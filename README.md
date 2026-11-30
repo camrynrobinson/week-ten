@@ -1,5 +1,7 @@
 # week-ten
 
+[week ten slides](https://shawngraham.github.io/hist3000-f26/slides/wk10.html)
+
 ### gameifying to learn
 
 - games don't have to be complicated.
